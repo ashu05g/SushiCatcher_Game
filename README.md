@@ -10,15 +10,15 @@
 ## 📸 Screenshots
 
 ### Main Menu
-![Main Menu](./Screenshots/MainMenu.png)
+![Main Menu](./pics/MainMenu.png)
 *Bamboo forest night scene with action splash art*
 
 ### Gameplay
-![Gameplay](./Screenshots/Gameplay.png)
+![Gameplay](./pics/GamePlay.png)
 *Sushi flying up from the bottom — aim and throw your chopstick*
 
 ### Game Over
-![Game Over](./Screenshots/GameOver.png)
+![Game Over](./pics/GameOver.png)
 *Final score and personal best displayed on game over*
 
 ---
