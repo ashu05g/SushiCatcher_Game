@@ -4,7 +4,9 @@
 
 ---
 ## 🎥 Demo Video
+[![Watch Demo](https://img.shields.io/badge/Watch-Demo%20Video-red?style=for-the-badge&logo=github)](https://github.com/ashu05g/SushiCatcher_Game/releases/download/v01/CubeNinja_as_SushiCatcher.mp4)
 
+![Gameplay Demo Preview](./pics/CubeNinja_as_SushiCatcher-ezgif.com-video-to-gif-converter.gif)
 ---
 
 ## 📸 Screenshots
